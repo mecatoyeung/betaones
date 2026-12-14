@@ -4,10 +4,20 @@ export interface PartnerAsset {
   logoPath: string;
 }
 
+export function assetUrl(path: string): string {
+  const base = import.meta.env.BASE_URL || '/';
+  const normalizedBase = base.endsWith('/') ? base : `${base}/`;
+  return `${normalizedBase}${path.replace(/^\/+/, '')}`;
+}
+
+export const SITE_URL = (
+  import.meta.env.VITE_SITE_URL || 'https://betaones.com'
+).replace(/\/+$/, '');
+
 export const COMPANY_INFO = {
   name: 'BetaOne Systems Limited',
   shortName: 'BetaOne',
-  domain: 'https://betaones.com',
+  domain: SITE_URL,
   mapsUrl:
     'https://maps.google.com/?q=Westley+Square+48+Hoi+Yuen+Road+Kwun+Tong+Kowloon+Hong+Kong',
   phone: '+852 3797 7280',
@@ -21,26 +31,26 @@ export const PARTNERS: PartnerAsset[] = [
   {
     id: 'hp',
     name: 'HP',
-    logoPath: '/images/partners/hp.png',
+    logoPath: assetUrl('images/partners/hp.png'),
   },
   {
     id: 'dell',
     name: 'Dell',
-    logoPath: '/images/partners/dell.png',
+    logoPath: assetUrl('images/partners/dell.png'),
   },
   {
     id: 'lenovo',
     name: 'Lenovo',
-    logoPath: '/images/partners/lenovo.png',
+    logoPath: assetUrl('images/partners/lenovo.png'),
   },
   {
     id: 'checkpoint',
     name: 'Check Point',
-    logoPath: '/images/partners/checkpoint.png',
+    logoPath: assetUrl('images/partners/checkpoint.png'),
   },
   {
     id: 'ruckus',
     name: 'Ruckus (CommScope)',
-    logoPath: '/images/partners/ruckus.png',
+    logoPath: assetUrl('images/partners/ruckus.png'),
   },
 ];

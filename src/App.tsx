@@ -29,7 +29,7 @@ function ScrollManager() {
 export function App() {
   return (
     <LanguageProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <ScrollManager />
         <div className="min-h-screen flex flex-col bg-[#F4F6F9] text-slate-900">
           <Navbar />

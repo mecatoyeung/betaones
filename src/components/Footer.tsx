@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { MapPin, Phone, Mail, ShieldCheck, Layers, ArrowUpRight } from 'lucide-react';
-import { COMPANY_INFO } from '../data/siteContent';
+import { COMPANY_INFO, assetUrl } from '../data/siteContent';
 import { useI18n } from '../i18n/LanguageContext';
 
 export function Footer() {
@@ -22,7 +22,7 @@ export function Footer() {
               aria-label={COMPANY_INFO.name}
             >
               <img
-                src="/images/betaone-logo.webp"
+                src={assetUrl('images/betaone-logo.webp')}
                 alt={COMPANY_INFO.name}
                 className="h-9 w-auto object-contain"
               />

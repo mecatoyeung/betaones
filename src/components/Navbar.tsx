@@ -8,6 +8,7 @@ import {
   ArrowUpRight,
 } from 'lucide-react';
 import { useI18n } from '../i18n/LanguageContext';
+import { assetUrl } from '../data/siteContent';
 import { LanguageSwitcher } from './LanguageSwitcher';
 
 export function Navbar() {
@@ -51,7 +52,7 @@ export function Navbar() {
             aria-label="BetaOne Systems Limited"
           >
             <img
-              src="/images/betaone-logo.webp"
+              src={assetUrl('images/betaone-logo.webp')}
               alt="BetaOne Systems Limited"
               className="h-8 sm:h-9 lg:h-11 w-auto object-contain"
             />
