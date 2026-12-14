@@ -33,12 +33,8 @@ jobs:
 
       - name: Build for GitHub Pages
         env:
-          # When switching to your custom domain (betaones.com):
-          # 1. Change VITE_BASE_PATH to /
-          # 2. Change VITE_SITE_URL to https://betaones.com
-          # 3. Add public/CNAME containing: betaones.com
-          VITE_BASE_PATH: /betaones/
-          VITE_SITE_URL: https://mecatoyeung.github.io/betaones
+          VITE_BASE_PATH: /
+          VITE_SITE_URL: https://betaones.com
         run: npm run build
 
       - name: Setup Pages
