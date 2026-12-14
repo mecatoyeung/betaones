@@ -1,0 +1,362 @@
+{
+  "meta": {
+    "homeTitle": "BetaOne Systems Limited | Simplify Complexity — Enterprise IT & AI Solutions",
+    "homeDescription": "BetaOne Systems Limited empowers businesses through IT and AI solutions that simplify complexity — AI System Consulting, ISO/IEC 42001 Governance, Brand-Neutral Architecture, and Data Engineering.",
+    "contactTitle": "Contact Us | BetaOne Systems Limited — IT & AI Consultation",
+    "contactDescription": "Contact BetaOne Systems Limited in Hong Kong for AI System Consulting, ISO/IEC 42001 Governance, Brand-Neutral Architecture, Data Engineering, and Enterprise IT Solutions."
+  },
+  "nav": {
+    "about": "About",
+    "missionVision": "Mission & Vision",
+    "coreValues": "Core Values",
+    "ourPeople": "Our People",
+    "whatWeDo": "What We Do",
+    "itSolutions": "IT Solutions",
+    "partners": "Partners",
+    "contactUs": "Contact Us",
+    "getConsultation": "Get AI Consultation",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "languageLabel": "Switch language"
+  },
+  "hero": {
+    "eyebrow": "BetaOne Systems Limited · IT & AI Enabler",
+    "titlePrefix": "Simplify Complexity. Drive",
+    "titleHighlight": "Business Excellence.",
+    "lead": "We empower businesses through IT and AI solutions that simplify complexity—combining end-to-end AI engineering, ISO/IEC 42001 governance, brand-neutral architecture, and enterprise IT foundations to turn technology into engines of value innovation.",
+    "primaryCta": "Get AI Consultation",
+    "secondaryCta": "Explore What We Do",
+    "pillars": [
+      { "id": "ai-consulting", "label": "AI System Consulting" },
+      { "id": "ai-governance", "label": "ISO/IEC 42001 Governance" },
+      { "id": "brand-neutral", "label": "Brand-Neutral Architecture" },
+      { "id": "data-value", "label": "AI-Ready Data" }
+    ]
+  },
+  "whatWeDo": {
+    "eyebrow": "What We Do",
+    "heading": "Enterprise AI & Data Capabilities",
+    "subtitle": "Practical, vendor-independent AI consulting, ISO/IEC 42001 governance, and modern data engineering built to integrate cleanly with your enterprise landscape.",
+    "discussCta": "Discuss this capability",
+    "items": [
+      {
+        "id": "ai-consulting",
+        "badge": "AI Advisory & Engineering",
+        "title": "AI System Consulting & Development",
+        "shortTitle": "AI System Consulting & Development",
+        "description": "End-to-end advisory and custom AI engineering designed to integrate seamlessly into your existing enterprise workflows.",
+        "inquiryKey": "ai-consulting",
+        "highlights": [
+          "Enterprise Workflow Integration",
+          "Custom AI Engineering",
+          "Production Deployment"
+        ]
+      },
+      {
+        "id": "ai-governance",
+        "badge": "ISO/IEC 42001 Aligned",
+        "title": "AI Governance & Data Privacy (ISO/IEC 42001 Aligned)",
+        "shortTitle": "AI Governance & Data Privacy",
+        "description": "Structured AI risk management, privacy-by-design, and compliance frameworks built around ISO/IEC 42001 standards.",
+        "inquiryKey": "ai-governance",
+        "highlights": [
+          "AI Risk Management",
+          "Privacy-by-Design",
+          "Compliance Frameworks"
+        ]
+      },
+      {
+        "id": "brand-neutral",
+        "badge": "Vendor-Independent",
+        "title": "Brand-Neutral Architecture",
+        "shortTitle": "Brand-Neutral Architecture",
+        "description": "Objective technology selection free from vendor lock-in—recommending and integrating the best-fit models and platforms for your goals.",
+        "inquiryKey": "brand-neutral",
+        "highlights": [
+          "Zero Vendor Lock-In",
+          "Best-Fit Model Selection",
+          "Multi-Platform Integration"
+        ]
+      },
+      {
+        "id": "data-value",
+        "badge": "Data Engineering & BI",
+        "title": "Unlocking Data Value (Data Engineering & AI Readiness)",
+        "shortTitle": "Unlocking Data Value",
+        "description": "From ETL/ELT pipelines and unstructured document parsing to data warehousing, quality governance, and BI—we turn fragmented data into trusted, AI-ready assets.",
+        "inquiryKey": "data-engineering",
+        "highlights": [
+          "ETL/ELT & Document Parsing",
+          "Data Warehousing & Quality",
+          "BI & AI-Ready Assets"
+        ]
+      }
+    ]
+  },
+  "missionVision": {
+    "eyebrow": "Mission, Vision & Values",
+    "heading": "Turning Complexity Into Clarity",
+    "aboutIntro": "BetaOne helps companies modernize technology, reimagine processes, and transform experiences so they stay ahead in a fast-changing world. We apply proven expertise to help you get ahead of challenges, sense opportunities sooner, and outpace change.",
+    "mission": {
+      "eyebrow": "Our Mission",
+      "title": "Simplify Complexity",
+      "description": "We empower businesses through IT and AI solutions that simplify complexity."
+    },
+    "vision": {
+      "eyebrow": "Our Vision",
+      "title": "Business Excellence.",
+      "description": "We believe technology is not just tools, but the engines of Value Innovation & Business Excellence."
+    },
+    "valuesHeading": "Our Core Values",
+    "valuesSubheading": "Guiding Every Engagement",
+    "values": [
+      {
+        "id": "customer-centricity",
+        "title": "Customer-Centricity",
+        "description": "We tailor solutions to real-world needs, ensuring relevance and impact."
+      },
+      {
+        "id": "simplification",
+        "title": "Simplification",
+        "description": "We turn complexity into clarity through automation and streamlined design."
+      },
+      {
+        "id": "intelligent-innovation",
+        "title": "Intelligent Innovation",
+        "description": "We embrace AI and emerging technologies to unlock smarter decisions."
+      },
+      {
+        "id": "compliance-security",
+        "title": "Compliance & Security",
+        "description": "We uphold regulatory standards and protect data integrity."
+      }
+    ],
+    "peopleEyebrow": "Our People & Culture",
+    "peopleTitle": "People-First, Independent & Objective Advisory",
+    "peopleBody": "People are at our core. Our team is committed to helping organizations solve IT, AI, and cybersecurity challenges with integrity and trustworthiness—delivering independent, vendor-neutral guidance so you can make the right technology decisions with confidence."
+  },
+  "solutions": {
+    "eyebrow": "Enterprise IT Foundations",
+    "heading": "Comprehensive IT Solutions & Services",
+    "subtitle": "Built on BetaOne's proven track record across infrastructure, enterprise applications, smart workplaces, and cloud operations—giving your AI initiatives a resilient foundation.",
+    "viewDetails": "View full details",
+    "close": "Close",
+    "closeAria": "Close solution details",
+    "requestConsultation": "Request Consultation",
+    "items": [
+      {
+        "id": "solution-overview",
+        "category": "Architecture & Optimization",
+        "title": "Solution Overview",
+        "summary": "Combining digital thinking with a consultative approach to envision, build, and run resilient enterprise infrastructure.",
+        "tags": ["Infrastructure Architecture", "Cost Optimization", "Monitoring & Automation"],
+        "subSections": [
+          {
+            "title": "Infrastructure Architecture",
+            "body": "Infrastructure Architecture provides a structured, modern foundation for supporting innovation across your enterprise. BetaOne helps maximize automation and software-defined data center (SDDC) capabilities through a business-aligned service catalog model."
+          },
+          {
+            "title": "Performance and Total Cost Optimization",
+            "body": "Effective cost optimization maximizes business value rather than simply cutting spend. We design IT service sizing, architecture, availability, scale, and service modes aligned with your exact SLA and operational requirements."
+          },
+          {
+            "title": "Monitoring and Automation Service",
+            "body": "Manage hybrid environments at scale and strengthen IT service SLAs. Whether agent-based or agentless, automated monitoring deploys tailored configurations, detects new component instances, and maps them cleanly to management templates."
+          }
+        ]
+      },
+      {
+        "id": "software-hardware",
+        "category": "Infrastructure & Security",
+        "title": "Software & Hardware",
+        "summary": "End-to-end hardware, software, network security, and smart AV integration sourced from leading global technology brands.",
+        "tags": ["Compute & Storage", "Network & Security", "Smart AV Systems"],
+        "subSections": [
+          {
+            "title": "Enterprise Infrastructure",
+            "body": "From PCs, notebooks, servers, and storage to enterprise applications, BetaOne builds always-on digital infrastructure designed to anticipate change and deliver seamless, intuitive experiences."
+          },
+          {
+            "title": "Network, Security & Cloud",
+            "body": "We treat security as the starting point for business outcomes—combining advisory, transformation, and managed services to provide a 360-degree view that eliminates blind spots and addresses emerging threats."
+          },
+          {
+            "title": "Audio & Video Systems",
+            "body": "Deliver high-performing smart conference and meeting room technology integrated into your existing IT platforms, extending the functionality and reliability of your voice and video collaboration investments."
+          }
+        ]
+      },
+      {
+        "id": "project-management",
+        "category": "Strategy & Delivery",
+        "title": "Project Management",
+        "summary": "Orchestrating strategy, human-centered design, and technology execution to deliver insight at speed and solutions at scale.",
+        "tags": ["Audience Insight", "Customer Experience", "Employee Enablement"],
+        "subSections": [
+          {
+            "title": "Insight & Research",
+            "body": "We place direct research of target audiences at the center of every engagement—using structured discovery and user insights as the north star for project delivery."
+          },
+          {
+            "title": "Customer Experience",
+            "body": "Every approach, product, and deliverable applies human-centered design principles and Design Thinking so solutions align naturally with how customers interact with your business."
+          },
+          {
+            "title": "Employee Experience",
+            "body": "We help organizations build capable teams, nurture the right skill sets, and align operational structures so human capability drives lasting transformation."
+          }
+        ]
+      },
+      {
+        "id": "system-application",
+        "category": "Enterprise Applications",
+        "title": "System & Application",
+        "summary": "Modernizing core business applications and breaking down silos across customer, workforce, partner, and finance operations.",
+        "tags": ["CX / CRM & ERP", "HCM & SCM", "Platform Modernization"],
+        "subSections": [
+          {
+            "title": "End-to-End Application Services",
+            "body": "Your enterprise applications sit at the core of your IT structure. BetaOne helps digitally transform front- and back-office business processes spanning CX/CRM, HCM, SCM, and finance/ERP."
+          },
+          {
+            "title": "Leveraging Your Existing Software",
+            "body": "Through alliances with leading software vendors, we help your business extract greater value from existing platforms—building practical roadmaps to modernize, integrate, and operate your landscape."
+          }
+        ]
+      },
+      {
+        "id": "smart-working-place",
+        "category": "Modern Workplace",
+        "title": "Smart Working Place",
+        "summary": "Empowering agile, work-from-anywhere teams with secure digital workplace tools designed for higher productivity and satisfaction.",
+        "tags": ["Agile Workspaces", "Remote Collaboration", "Workplace Productivity"],
+        "subSections": [
+          {
+            "title": "Smart Working Model",
+            "body": "Smart working leverages modern digital technologies to improve both operational performance and job satisfaction—giving employees the tools and flexibility to determine how, when, and where they work most effectively."
+          },
+          {
+            "title": "Connected Anywhere Collaboration",
+            "body": "Beyond remote access, agile smart working combines reliable collaboration platforms, endpoint security, and seamless workflow connectivity so distributed teams stay productive from anywhere."
+          }
+        ]
+      },
+      {
+        "id": "it-service-support",
+        "category": "Cloud & Managed Support",
+        "title": "IT Service & Support",
+        "summary": "Guiding cloud transformation, infrastructure migration, and ongoing IT optimization tailored to your operational goals.",
+        "tags": ["Cloud Transformation", "Migration Strategy", "Ongoing IT Guidance"],
+        "subSections": [
+          {
+            "title": "Cloud Transformation & Migration",
+            "body": "Cloud transformation unlocks efficiency gains, agility, and new business models. BetaOne helps transition traditional IT infrastructure to optimized cloud architectures with clear migration strategies and roadmaps."
+          },
+          {
+            "title": "Advisory & Lifecycle Support",
+            "body": "From initial architecture assessment through ongoing technical guidance, we advise on best-fit technologies and provide dependable support so your IT environment runs smoothly."
+          }
+        ]
+      }
+    ]
+  },
+  "partners": {
+    "eyebrow": "Our Partners",
+    "heading": "Trusted Technology Partners",
+    "subtitle": "Over the years, we have helped and guided organizations to achieve outstanding results.",
+    "categories": {
+      "hp": "Enterprise Computing",
+      "dell": "Infrastructure & Storage",
+      "lenovo": "Data Center & Devices",
+      "checkpoint": "Cybersecurity",
+      "ruckus": "Enterprise Networking"
+    }
+  },
+  "ctaBanner": {
+    "eyebrow": "Ready to Simplify Complexity?",
+    "heading": "Start Your AI & IT Journey Today",
+    "subtitle": "Connect with BetaOne's advisory team for vendor-neutral AI system consulting, ISO/IEC 42001 governance, or enterprise IT modernization.",
+    "primaryCta": "Contact Us",
+    "footnote": "Brand-neutral guidance · ISO/IEC 42001 aligned · Hong Kong enterprise IT & AI specialists"
+  },
+  "contact": {
+    "backHome": "Back to Home",
+    "eyebrow": "Contact Us",
+    "titlePrefix": "Let's",
+    "titleHighlight": "Simplify Complexity",
+    "titleSuffix": "Together",
+    "subtitle": "We're a friendly bunch — we create IT and AI solutions for organizations with a passion for quality. Tell us about your goals and our team will respond promptly.",
+    "infoHeading": "Get in Touch with BetaOne",
+    "infoSubtitle": "Reach our Hong Kong advisory and engineering team directly via phone, email, or the inquiry form.",
+    "addressLabel": "Office Address",
+    "addressValue": "Room 09, 15/F, Westley Square, 48 Hoi Yuen Road, Kwun Tong, Kowloon, Hong Kong",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "whyEyebrow": "Why Work With BetaOne",
+    "whyHeading": "Objective, Business-First Guidance",
+    "whyItems": [
+      {
+        "title": "Brand-Neutral Architecture:",
+        "description": "Recommendations built around your goals without vendor lock-in."
+      },
+      {
+        "title": "ISO/IEC 42001 Aligned:",
+        "description": "AI governance, privacy-by-design, and compliance baked in from day one."
+      },
+      {
+        "title": "End-to-End Delivery:",
+        "description": "From data readiness and AI consulting to infrastructure and ongoing IT support."
+      }
+    ],
+    "formHeading": "Send Us an Inquiry",
+    "formSubtitle": "Complete the form below and our specialists will follow up to schedule a consultation.",
+    "successTitle": "Thank You — Your Inquiry Has Been Sent",
+    "successBody": "We appreciate you reaching out to BetaOne Systems Limited. Our team will review your message and get back to you shortly.",
+    "sendAnother": "Send Another Inquiry",
+    "fields": {
+      "nameLabel": "Full Name",
+      "namePlaceholder": "e.g. Alex Chan",
+      "emailLabel": "Work Email",
+      "emailPlaceholder": "alex@company.com",
+      "companyLabel": "Company / Organization",
+      "companyPlaceholder": "Your organization name",
+      "phoneLabel": "Phone Number",
+      "phonePlaceholder": "+852 0000 0000",
+      "inquiryTypeLabel": "Inquiry Topic",
+      "messageLabel": "How Can We Help?",
+      "messagePlaceholder": "Share your business goals, timeline, or specific IT / AI challenges..."
+    },
+    "inquiryOptions": [
+      { "queryKey": "ai-consulting", "label": "AI System Consulting & Development" },
+      { "queryKey": "ai-governance", "label": "AI Governance & Data Privacy (ISO/IEC 42001)" },
+      { "queryKey": "brand-neutral", "label": "Brand-Neutral Architecture" },
+      { "queryKey": "data-engineering", "label": "Unlocking Data Value (Data Engineering & AI Readiness)" },
+      { "queryKey": "enterprise-it", "label": "Enterprise IT Solutions & Support" },
+      { "queryKey": "general", "label": "General Inquiry" }
+    ],
+    "topicPrefillPrefix": "I would like to discuss",
+    "topicPrefillSuffix": "for our organization.",
+    "footerNote": "Protected inquiry form · Direct response from BetaOne Systems Limited",
+    "submitButton": "Send Inquiry",
+    "submittingButton": "Sending...",
+    "errors": {
+      "required": "Please fill in your full name, work email, and message.",
+      "invalidEmail": "Please enter a valid work email address.",
+      "generic": "We could not send your inquiry right now. Please email us directly at Sales@betaones.com.",
+      "network": "Network error while submitting your inquiry. Please email us directly at Sales@betaones.com or call +852 3797 7280."
+    }
+  },
+  "footer": {
+    "tagline": "Simplify Complexity · Business Excellence",
+    "description": "We empower businesses through IT and AI solutions that simplify complexity—turning technology into engines of value innovation and business excellence.",
+    "badges": [
+      "ISO/IEC 42001 Aligned",
+      "Brand-Neutral Advisory"
+    ],
+    "companyCol": "Company",
+    "whatWeDoCol": "What We Do",
+    "solutionsCol": "IT Solutions",
+    "copyright": "© 2026 BetaOne Systems Limited. All rights reserved.",
+    "moto": "Be The One of Your IT Guidance"
+  }
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://betaones.com/sitemap.xml

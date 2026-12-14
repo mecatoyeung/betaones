@@ -1,0 +1,362 @@
+{
+  "meta": {
+    "homeTitle": "BetaOne Systems Limited — 化繁為簡 | 企業 IT 與 AI 解決方案",
+    "homeDescription": "BetaOne Systems Limited 透過化繁為簡的 IT 與 AI 解決方案賦能企業——涵蓋 AI 系統顧問與開發、ISO/IEC 42001 AI 治理與數據私隱、品牌中立架構及數據工程服務。",
+    "contactTitle": "聯絡我們 | BetaOne Systems Limited — 預約 IT 與 AI 顧問諮詢",
+    "contactDescription": "歡迎聯絡位於香港的 BetaOne Systems Limited 團隊，查詢 AI 系統顧問與開發、ISO/IEC 42001 AI 治理、品牌中立架構、數據工程及企業 IT 解決方案。"
+  },
+  "nav": {
+    "about": "關於我們",
+    "missionVision": "使命與願景",
+    "coreValues": "核心價值",
+    "ourPeople": "團隊理念",
+    "whatWeDo": "核心服務",
+    "itSolutions": "IT 解決方案",
+    "partners": "合作夥伴",
+    "contactUs": "聯絡我們",
+    "getConsultation": "預約 AI 顧問諮詢",
+    "openMenu": "開啟導覽選單",
+    "closeMenu": "關閉導覽選單",
+    "languageLabel": "切換語言"
+  },
+  "hero": {
+    "eyebrow": "BetaOne Systems Limited · 企業 IT 與 AI 賦能夥伴",
+    "titlePrefix": "化繁為簡，驅動",
+    "titleHighlight": "卓越業務發展。",
+    "lead": "我們透過化繁為簡的 IT 與 AI 解決方案賦能企業——結合端到端 AI 系統工程、ISO/IEC 42001 治理框架、品牌中立架構與穩健的企業 IT 基建，將科技轉化為價值創新與卓越營運的引擎。",
+    "primaryCta": "預約 AI 顧問諮詢",
+    "secondaryCta": "探索核心服務",
+    "pillars": [
+      { "id": "ai-consulting", "label": "AI 系統顧問與開發" },
+      { "id": "ai-governance", "label": "ISO/IEC 42001 AI 治理" },
+      { "id": "brand-neutral", "label": "品牌中立架構" },
+      { "id": "data-value", "label": "AI 就緒數據資產" }
+    ]
+  },
+  "whatWeDo": {
+    "eyebrow": "核心服務",
+    "heading": "企業級 AI 與數據能力",
+    "subtitle": "務實且獨立於單一供應商的 AI 顧問服務、ISO/IEC 42001 合規治理與現代化數據工程，助您無縫整合至現有企業架構。",
+    "discussCta": "諮詢此服務方案",
+    "items": [
+      {
+        "id": "ai-consulting",
+        "badge": "AI 顧問與工程",
+        "title": "AI 系統顧問與開發",
+        "shortTitle": "AI 系統顧問與開發",
+        "description": "提供端到端策略諮詢及度身訂造的 AI 工程開發，無縫融入您現有的企業工作流程。",
+        "inquiryKey": "ai-consulting",
+        "highlights": [
+          "企業工作流程無縫整合",
+          "度身訂造 AI 系統工程",
+          "穩定落地與生產部署"
+        ]
+      },
+      {
+        "id": "ai-governance",
+        "badge": "符合 ISO/IEC 42001 標準",
+        "title": "AI 治理與數據私隱（對齊 ISO/IEC 42001）",
+        "shortTitle": "AI 治理與數據私隱",
+        "description": "圍繞 ISO/IEC 42001 標準建立系統化的 AI 風險管理、「私隱融入設計」（Privacy-by-Design）及合規管治框架。",
+        "inquiryKey": "ai-governance",
+        "highlights": [
+          "AI 風險管理機制",
+          "私隱融入設計",
+          "企業合規管治框架"
+        ]
+      },
+      {
+        "id": "brand-neutral",
+        "badge": "獨立中立 · 不綁定品牌",
+        "title": "品牌中立架構",
+        "shortTitle": "品牌中立架構",
+        "description": "客觀選型，擺脫單一供應商鎖定（Vendor Lock-in）——為您的業務目標推薦並整合最適合的 AI 模型與技術平台。",
+        "inquiryKey": "brand-neutral",
+        "highlights": [
+          "無供應商鎖定限制",
+          "客觀挑選最適合模型",
+          "跨平台靈活整合"
+        ]
+      },
+      {
+        "id": "data-value",
+        "badge": "數據工程與商業智能",
+        "title": "釋放數據價值（數據工程與 AI 就緒）",
+        "shortTitle": "釋放數據價值",
+        "description": "涵蓋 ETL/ELT 數據管道、非結構化文件解析、數據倉庫建設、品質管治及商業智能（BI）——將分散數據轉化為可靠且 AI 就緒的企業資產。",
+        "inquiryKey": "data-engineering",
+        "highlights": [
+          "ETL/ELT 與非結構化文件解析",
+          "數據倉庫與品質管治",
+          "BI 分析與 AI 就緒資產"
+        ]
+      }
+    ]
+  },
+  "missionVision": {
+    "eyebrow": "使命、願景與核心價值",
+    "heading": "化繁為簡，洞察先機",
+    "aboutIntro": "BetaOne 協助企業現代化科技架構、重塑營運流程並升級服務體驗，在瞬息萬變的商業環境中保持領先。我們運用歷經實戰驗證的專業能力，助您搶先應對挑戰、及早發掘機遇並超越轉變。",
+    "mission": {
+      "eyebrow": "我們的使命",
+      "title": "化繁為簡",
+      "description": "我們透過化繁為簡的 IT 與 AI 解決方案賦能企業成長。"
+    },
+    "vision": {
+      "eyebrow": "我們的願景",
+      "title": "卓越業務發展",
+      "description": "我們深信科技不只是工具，而是推動「價值創新」與「卓越業務發展」的核心引擎。"
+    },
+    "valuesHeading": "核心價值",
+    "valuesSubheading": "貫徹每一個企業項目",
+    "values": [
+      {
+        "id": "customer-centricity",
+        "title": "以客為本",
+        "description": "因應實際業務需要量身設計方案，確保切合場景並帶來實質成效。"
+      },
+      {
+        "id": "simplification",
+        "title": "化繁為簡",
+        "description": "透過自動化與精簡流暢的架構設計，將複雜難題轉化為清晰方案。"
+      },
+      {
+        "id": "intelligent-innovation",
+        "title": "智能創新",
+        "description": "積極擁抱 AI 與新興科技，協助企業作出更明智的業務決策。"
+      },
+      {
+        "id": "compliance-security",
+        "title": "合規與安全",
+        "description": "嚴格遵守監管標準，全面保障企業數據的完整性與安全性。"
+      }
+    ],
+    "peopleEyebrow": "團隊與服務理念",
+    "peopleTitle": "以人為本、獨立且客觀的專業顧問",
+    "peopleBody": "人才是我們的核心。我們的團隊致力協助各行業機構以誠信與可靠態度解決 IT、AI 及網絡安全挑戰——提供獨立、品牌中立的專業建議，讓您自信作出正確的科技決策。"
+  },
+  "solutions": {
+    "eyebrow": "企業 IT 基建根基",
+    "heading": "全方位企業 IT 解決方案與服務",
+    "subtitle": "承傳 BetaOne 在基礎設施、企業應用、智能工作間及雲端營運的豐富經驗，為您的 AI 轉型項目建立堅實後盾。",
+    "viewDetails": "查看詳細內容",
+    "close": "關閉",
+    "closeAria": "關閉解決方案詳情",
+    "requestConsultation": "預約諮詢",
+    "items": [
+      {
+        "id": "solution-overview",
+        "category": "架構與效能優化",
+        "title": "解決方案概覽",
+        "summary": "結合數碼思維與顧問式服務方法，協助企業規劃、建構並營運具高韌性的 IT 基礎設施。",
+        "tags": ["基礎設施架構", "總體成本優化", "自動化監控"],
+        "subSections": [
+          {
+            "title": "基礎設施架構設計",
+            "body": "提供結構化且現代化的架構基礎以支援企業持續創新。BetaOne 透過對齊業務需求的服務目錄模式，協助企業充分發揮自動化與軟件定義數據中心（SDDC）的潛力。"
+          },
+          {
+            "title": "效能與總體成本優化",
+            "body": "真正的成本優化在於最大化業務價值，而非單純削減開支。我們根據您的 SLA 與營運要求，精準設計 IT 服務規模、架構、可用性與擴展模式。"
+          },
+          {
+            "title": "自動化監控與維運服務",
+            "body": "大規模管理混合雲環境並提升 IT 服務水平協議（SLA）。無論採用代理（Agent-based）或無代理模式，均能自動部署監控配置、偵測新增組件並對應至標準管理範本。"
+          }
+        ]
+      },
+      {
+        "id": "software-hardware",
+        "category": "基建與資訊安全",
+        "title": "軟件與硬件整合",
+        "summary": "匯聚全球領先科技品牌，提供由運算儲存、網絡安全以至智能會議視聽系統的一站式整合方案。",
+        "tags": ["運算與儲存", "網絡安全與雲端", "智能視聽系統"],
+        "subSections": [
+          {
+            "title": "企業級基礎設施",
+            "body": "由個人電腦、手提電腦、伺服器與儲存設備至企業應用系統，BetaOne 建構全天候穩定運作的數碼基建，預判業務變化並提供流暢一致的使用體驗。"
+          },
+          {
+            "title": "網絡、安全與雲端架構",
+            "body": "我們將安全視作實現業務成果的起點——結合顧問規劃、架構轉型與託管服務，提供 360 度可視化防護，消除安全盲點並防範潛在威脅。"
+          },
+          {
+            "title": "會議室視聽（AV）系統整合",
+            "body": "運用您現有的 IT 平台整合高效能智能會議室科技，延伸現有語音與視像協作設備的功能及穩定性，提升團隊溝通體驗。"
+          }
+        ]
+      },
+      {
+        "id": "project-management",
+        "category": "策略規劃與交付",
+        "title": "項目管理與顧問",
+        "summary": "統籌策略規劃、以人為本設計及科技執行，助企業快速獲得洞察並大規模落地解決方案。",
+        "tags": ["用戶洞察研究", "客戶體驗設計", "團隊賦能"],
+        "subSections": [
+          {
+            "title": "洞察與深度研究",
+            "body": "在每個項目展開之初，以對目標受眾的直接研究為核心，透過系統化調研與用戶洞察作為整個項目交付的清晰方向。"
+          },
+          {
+            "title": "客戶體驗（CX）",
+            "body": "所有方法論、系統與交付成果均貫徹以人為本（Human-Centered Design）及設計思維原則，確保方案自然貼合客戶互動方式。"
+          },
+          {
+            "title": "員工體驗（EX）",
+            "body": "協助企業建立合適團隊、培育所需數碼技能及調整組織運作模式，讓人才實力成為推動長期數碼轉型的基石。"
+          }
+        ]
+      },
+      {
+        "id": "system-application",
+        "category": "企業核心應用",
+        "title": "系統與企業應用",
+        "summary": "現代化升級核心業務系統，打破客戶、員工、合作夥伴與財務營運之間的數據孤島。",
+        "tags": ["CX / CRM 與 ERP", "HCM 與供應鏈", "現有平台升級"],
+        "subSections": [
+          {
+            "title": "端到端應用系統服務",
+            "body": "企業應用系統是組織 IT 架構的核心。BetaOne 協助您數碼轉型前線及後勤業務流程，涵蓋客戶體驗 / 客戶關係管理（CX/CRM）、人力資本管理（HCM）、供應鏈（SCM）及財務 / ERP。"
+          },
+          {
+            "title": "充分發揮現有軟件投資價值",
+            "body": "透過與領先軟件供應商的合作網絡，我們協助您從現有平台發掘更大效益——制定切實可行的現代化、系統整合與維運路線圖。"
+          }
+        ]
+      },
+      {
+        "id": "smart-working-place",
+        "category": "現代化數碼工作間",
+        "title": "智能工作間方案",
+        "summary": "以安全靈活的數碼協作工具賦能隨時隨地辦公的敏捷團隊，全面提升工作效能與員工滿意度。",
+        "tags": ["敏捷辦公模式", "遙距安全協作", "提升團隊生產力"],
+        "subSections": [
+          {
+            "title": "智能工作模式",
+            "body": "智能工作（Smart Working）善用現代數碼科技同時提升營運效能與工作滿意度——讓團隊擁有合適工具與彈性，自主選擇最高效的工作方式、時間與地點。"
+          },
+          {
+            "title": "隨時隨地無縫協作",
+            "body": "超越傳統遙距連線，敏捷智能辦公結合可靠的雲端協作平台、端點安全防護及流暢工作流，讓跨地域團隊時刻保持高效生產力。"
+          }
+        ]
+      },
+      {
+        "id": "it-service-support",
+        "category": "雲端與託管支援",
+        "title": "IT 服務與技術支援",
+        "summary": "引領企業雲端轉型、基建遷移及持續 IT 效能優化，緊貼您的實際營運目標。",
+        "tags": ["雲端架構轉型", "系統遷移策略", "持續技術指導"],
+        "subSections": [
+          {
+            "title": "雲端轉型與系統遷移",
+            "body": "雲端轉型能釋放營運效率、業務敏捷度並開創新商業模式。BetaOne 協助將傳統 IT 架構平穩遷移至優化的雲端架構，並制定清晰遷移策略與轉型路線圖。"
+          },
+          {
+            "title": "顧問指導與全週期支援",
+            "body": "由初期架構評估以至日常技術支援，我們持續提供最適合的科技選型建議與可靠維護服務，確保您的 IT 環境穩定運作。"
+          }
+        ]
+      }
+    ]
+  },
+  "partners": {
+    "eyebrow": "合作夥伴",
+    "heading": "值得信賴的科技合作夥伴",
+    "subtitle": "多年來，我們一直協助及引領各行業機構實現卓越的業務成果。",
+    "categories": {
+      "hp": "企業運算設備",
+      "dell": "基建與儲存方案",
+      "lenovo": "數據中心與終端設備",
+      "checkpoint": "企業網絡安全",
+      "ruckus": "企業級網絡架構"
+    }
+  },
+  "ctaBanner": {
+    "eyebrow": "準備好化繁為簡了嗎？",
+    "heading": "立即展開您的 AI 與 IT 轉型之旅",
+    "subtitle": "立即聯絡 BetaOne 顧問團隊，探討品牌中立 AI 系統顧問、ISO/IEC 42001 治理或企業 IT 現代化升級方案。",
+    "primaryCta": "聯絡我們",
+    "footnote": "品牌中立專業建議 · 對齊 ISO/IEC 42001 標準 · 香港企業 IT 與 AI 專家"
+  },
+  "contact": {
+    "backHome": "返回首頁",
+    "eyebrow": "聯絡我們",
+    "titlePrefix": "與我們攜手",
+    "titleHighlight": "化繁為簡",
+    "titleSuffix": "，共創卓越",
+    "subtitle": "我們是一支親切專業的團隊——專注為重視品質的企業打造實用高效的 IT 與 AI 解決方案。歡迎分享您的目標，我們將盡快與您跟進。",
+    "infoHeading": "直接聯絡 BetaOne",
+    "infoSubtitle": "歡迎透過電話、電郵或右側查詢表格直接聯絡我們的香港顧問及工程團隊。",
+    "addressLabel": "辦公室地址",
+    "addressValue": "香港九龍觀塘開源道48號威利廣場15樓09室",
+    "phoneLabel": "聯絡電話",
+    "emailLabel": "電子郵件",
+    "whyEyebrow": "為何選擇 BetaOne",
+    "whyHeading": "客觀、以業務成果為先的專業指導",
+    "whyItems": [
+      {
+        "title": "品牌中立架構：",
+        "description": "圍繞您的業務目標提出建議，不受單一品牌或供應商限制。"
+      },
+      {
+        "title": "對齊 ISO/IEC 42001：",
+        "description": "由設計初期即融入 AI 管治、數據私隱保護與合規要求。"
+      },
+      {
+        "title": "端到端項目交付：",
+        "description": "由數據就緒、AI 系統顧問延伸至 IT 基建與持續技術支援。"
+      }
+    ],
+    "formHeading": "提交項目查詢",
+    "formSubtitle": "請填寫以下資料，我們的專業顧問團隊將會盡快聯絡您安排諮詢。",
+    "successTitle": "感謝您——我們已收到您的查詢",
+    "successBody": "感謝您聯絡 BetaOne Systems Limited。我們的團隊正審閱您的訊息，並將於短時間內與您聯絡。",
+    "sendAnother": "提交另一項查詢",
+    "fields": {
+      "nameLabel": "姓名",
+      "namePlaceholder": "例如：陳先生 / Alex Chan",
+      "emailLabel": "公司電郵",
+      "emailPlaceholder": "alex@company.com",
+      "companyLabel": "公司 / 機構名稱",
+      "companyPlaceholder": "請輸入您的公司或機構名稱",
+      "phoneLabel": "聯絡電話",
+      "phonePlaceholder": "+852 0000 0000",
+      "inquiryTypeLabel": "查詢類別",
+      "messageLabel": "您的需求與項目簡介",
+      "messagePlaceholder": "請簡述您的業務目標、預計時間表或目前面對的 IT / AI 挑戰..."
+    },
+    "inquiryOptions": [
+      { "queryKey": "ai-consulting", "label": "AI 系統顧問與開發" },
+      { "queryKey": "ai-governance", "label": "AI 治理與數據私隱（ISO/IEC 42001）" },
+      { "queryKey": "brand-neutral", "label": "品牌中立架構規劃" },
+      { "queryKey": "data-engineering", "label": "釋放數據價值（數據工程與 AI 就緒）" },
+      { "queryKey": "enterprise-it", "label": "企業 IT 解決方案與技術支援" },
+      { "queryKey": "general", "label": "一般查詢" }
+    ],
+    "topicPrefillPrefix": "我希望就貴公司的「",
+    "topicPrefillSuffix": "」方案進一步了解及安排顧問諮詢。",
+    "footerNote": "受保護的查詢表格 · 由 BetaOne Systems Limited 團隊直接回覆",
+    "submitButton": "傳送查詢",
+    "submittingButton": "正在傳送...",
+    "errors": {
+      "required": "請填寫您的姓名、公司電郵及查詢內容。",
+      "invalidEmail": "請輸入有效的公司電郵地址。",
+      "generic": "暫時未能傳送您的查詢，請直接電郵至 Sales@betaones.com 與我們聯絡。",
+      "network": "傳送時發生網絡錯誤，請直接電郵至 Sales@betaones.com 或致電 +852 3797 7280。"
+    }
+  },
+  "footer": {
+    "tagline": "化繁為簡 · 卓越業務發展",
+    "description": "我們透過化繁為簡的 IT 與 AI 解決方案賦能企業——將科技轉化為價值創新與卓越業務發展的引擎。",
+    "badges": [
+      "對齊 ISO/IEC 42001 標準",
+      "品牌中立顧問服務"
+    ],
+    "companyCol": "關於公司",
+    "whatWeDoCol": "核心服務",
+    "solutionsCol": "IT 解決方案",
+    "copyright": "© 2026 BetaOne Systems Limited. 版權所有。",
+    "moto": "Be The One of Your IT Guidance"
+  }
+}

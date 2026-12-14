@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/[cC][oO][nN][tT][aA][cC][tT][uU][sS]/?",
+      "destination": "/contactus/index.html"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
